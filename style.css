@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.top-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+select {
+  padding: 4px 8px;
+  font-size: 0.95rem;
+  border-radius: 4px;
+}
+
+.score-info p {
+  margin: 3px 0;
+  font-size: 0.95rem;
+}
+
+.button-group {
+  margin-bottom: 20px;
+}
+
+#restartContainer {
+  margin: 10px 0;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.game-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+#gameArea,
+#topScores {
+  width: 400px;
+  height: 400px;
+  background-color: white;
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#gameArea {
+  position: relative;
+}
+
+#topScores {
+  text-align: left;
+  padding: 20px;
+}
+
+/* Circle */
+.circle {
+  width: 50px;
+  height: 50px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.1s;
+}
+
+.circle:active {
+  transform: scale(0.9);
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark #gameArea,
+body.dark #topScores {
+  background-color: #1e1e1e;
+  border-color: #555;
+  color: #f0f0f0;
+}
+
+body.dark button {
+  background-color: #444;
+}
+
+body.dark .circle {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 300px;
+  width: 80%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+body.dark .modal-content {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+.modal-content h2 {
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+#modalCloseBtn,
+#twitterShareBtn {
+  padding: 8px 16px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+/* Tema arka planları */
+body.theme-default {
+  background-color: #f0f0f0;
+  background-image: none;
+}
+
+body.theme-city {
+  background-image: url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+body.theme-cyberpunk {
+  background-image: url('https://images.unsplash.com/photo-1607082349250-919abbd34a03?auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+body.theme-pixel {
+  background-image: url('https://images.unsplash.com/photo-1608493558856-1911d0eec3b1?auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+body.theme-space {
+  background-image: url('https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+body.theme-minimal {
+  background-color: #ffffff;
+  background-image: none;
+}
